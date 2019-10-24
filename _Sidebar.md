@@ -5,7 +5,7 @@
 3. a
 
 ### Installation
-1. [Entwicklungsumgebung](https://github.com/Zeta-Project/yzeta/wiki/Entwicklungsumgebung)
+1. [Setup the Environment](https://github.com/Zeta-Project/yzeta/wiki/setup-the-environment)
 2. [Docker](https://github.com/Zeta-Project/yzeta/wiki/Docker)
 3. a
 
