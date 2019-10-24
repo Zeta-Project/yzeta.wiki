@@ -1,1 +1,1 @@
-![yZeta-Architecture](https://https://drive.google.com/open?id=1PCgJR2URs72pGnZhtzAF1rU8hdK-EcI_)
+![yZeta-Architecture](https://github.com/Zeta-Project/yzeta/blob/addAttributes/wiki/yZeta-Architecture.png)
