@@ -1,7 +1,7 @@
 # yZeta
 ### Grundlagen
-1. [Zeta Technologien](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien)
-2. a
+1. [Zeta Technologys](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologys)
+2. [Zeta Architecture](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Architecture)
 3. a
 
 ### Installation
