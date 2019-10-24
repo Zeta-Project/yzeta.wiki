@@ -18,11 +18,21 @@ Node.js ist kein Framework oder Bibliothek, sondern eine auf der JavaScript-Engi
 ## NPM
 NPM ist ein Paketmanager zur Verwaltung von Modulen für node.js, so auch der Name (Node Package Manager). In den letzten Jahren hat sich NPM allerdings zu einem weit verbreiteten Standard in der JavaScript-Welt entwickelt. Das NPM Repository gilt mittlerweile laut Aussage von Node.js als weltweit größtes Ökosystem für OSS-Bibliotheken. Eine vergleichbare Technologie ist z.B. Maven, ein Paketmanager für Java.
 ## Yarn
-
+->Bearbeiten<-
+YARN (Yet Another Resource Negotiator) ist der Ressourcenverwalter von Hadoop 2.0. Dieser agiert ähnlich wie ein Betriebssystem für das Hadoop Cluster.
+ 
+Wenn eine Applikation auf Hadoop gestartet wird, dann teilt dieser der Applikation die nötigen Ressourcen: CPU, RAM, Festplatten und Netzwerk zu und sagt wo diese ihre Prozesse starten darf.
+ 
+Die Applikation wird dann von YARN überwacht und verwaltet bis sie beendet ist.
 
 ## Browserify
+->Bearbeiten<-
+Browserify ist ein Open-Source-JavaScript-Tool, mit dem Entwickler Module im Node.js-Stil schreiben können, die zur Verwendung im Browser kompiliert werden. Mit Browserify können Sie require im Browser verwenden, genauso wie Sie es in Node verwenden würden.
 
 ## Es 6 modules
+->Bearbeiten<-
+ES6 hilft Ihnen mit dem Konzept der Module. Ein Modul ist nichts anderes als ein Teil des in eine Datei geschriebenen JavaScript-Codes. ... Vereinfacht ausgedrückt, helfen Ihnen die Module, den Code in Ihr Modul zu schreiben und nur die Teile des Codes freizulegen, auf die andere Teile Ihres Codes zugreifen sollten.
+
 ## Yarn
 ## Bower
 ## Polymer
