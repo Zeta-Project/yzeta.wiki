@@ -1,1 +1,1 @@
-![yZeta-Architecture](https://drive.google.com/open?id=1TsXtXC4qe4JojT0IibLyZcWMaO1spIDy)
+![yZeta-Architecture](https://https://drive.google.com/open?id=1PCgJR2URs72pGnZhtzAF1rU8hdK-EcI_)
