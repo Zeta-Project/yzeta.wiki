@@ -14,7 +14,13 @@ Im Zeta Projekt wird brace zur Definition der DSL’s im Zeta Code-Editor (DSL-E
 ## Webpack
 Webpack ist ein Modul-Packer, der JavaScript-Dateien für die Nutzung im Browser zu einer oder wenigen Dateien (js-Bundles) bündelt. Mit entsprechenden Plug-ins können neben JavaScript-Dateien auch Elemente wie HTML,CSS oder SVG Dateien konvertiert werden. Die Standardbezeichnung der Konfigurationsdatei lautet webpack.config.js. Webpack erfordert allerdings die Installation von Node.js. Wichtig ist dabei zubeachten, dass es einen wesentlichen Unterschied zwischen Modul-Packern und Modul-Ladern. Während Module loader Werkzeuge Module erst zur Laufzeit laden, packen module packer die Module bevor sie im Browser geladen werden. Ähnliche Technologien sind Gulp, Grunt oder node-browserify.
 ## Node.js
-Node.js ist kein Framework oder Bibliothek, sondern eine auf der JavaScript-Engine V8 basierende Server-Seitige Laufzeitumgebung. Node.js wird hauptsächlich zur Entwicklung von skalierbaren Netzwerkanwendungen eingesetzt. Durch Node.js wird ermöglicht Server-Seitig mit JavaScript zu entwickeln. Da JavaScript eine Ereignisgesteuerte Architektur vorgibt, is Node.js im Verhältnis zu vergleichbaren Technologien schlank und effizient. 
+Node.js ist kein Framework oder Bibliothek, sondern eine auf der JavaScript-Engine V8 basierende Server-Seitige Laufzeitumgebung. Node.js wird hauptsächlich zur Entwicklung von skalierbaren Netzwerkanwendungen eingesetzt. Durch Node.js wird ermöglicht Server-Seitig mit JavaScript zu entwickeln. Da JavaScript eine Ereignisgesteuerte Architektur vorgibt, is Node.js im Verhältnis zu vergleichbaren Technologien schlank und effizient.
+* serverseitige Plattform zum Betrieb von Netzwerkanwendungen
+* Event- und nicht Thread-basiert → ressourcenschonend
+* bietet einen eignen Webserver, theoretisch auf Apache oder nginx zu verzichten
+* verfügt über integrierte Module; über npm Module nachladen
+
+
 ## NPM
 NPM ist ein Paketmanager zur Verwaltung von Modulen für node.js, so auch der Name (Node Package Manager). In den letzten Jahren hat sich NPM allerdings zu einem weit verbreiteten Standard in der JavaScript-Welt entwickelt. Das NPM Repository gilt mittlerweile laut Aussage von Node.js als weltweit größtes Ökosystem für OSS-Bibliotheken. Eine vergleichbare Technologie ist z.B. Maven, ein Paketmanager für Java.
 ## Yarn
@@ -32,6 +38,8 @@ Browserify ist ein Open-Source-JavaScript-Tool, mit dem Entwickler Module im Nod
 ## Es 6 modules
 ->Bearbeiten<-
 ES6 hilft Ihnen mit dem Konzept der Module. Ein Modul ist nichts anderes als ein Teil des in eine Datei geschriebenen JavaScript-Codes. ... Vereinfacht ausgedrückt, helfen Ihnen die Module, den Code in Ihr Modul zu schreiben und nur die Teile des Codes freizulegen, auf die andere Teile Ihres Codes zugreifen sollten.
+## Zeta Silhouette
+html5shiv und respond.js - für legacy Browsers (sollte entfernt werden, schlanker und übersichtlicher)
 
 ## Yarn
 ## Bower
