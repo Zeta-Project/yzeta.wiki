@@ -6,7 +6,7 @@
 
 ### Installation
 
-1. [Docker]
+1. [Docker](https://github.com/Zeta-Project/yzeta/wiki/Docker)
 2. b
 3. b
 
