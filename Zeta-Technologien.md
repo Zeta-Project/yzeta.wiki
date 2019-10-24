@@ -1,12 +1,12 @@
 Folgend werden die in Zeta verwendeten Technologien erklärt und eingeordnet.
 
 * [(Ace (Brace)](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#ace-editor-brace)
-* Webpack
-* Node.js
-* NPM
-* Yarn
-* Bower
-* Polymer
+* Webpack(https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#webpack)
+* Node.js(https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#node.js)
+* NPM(https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#NPM)
+* Yarn(https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#Yarn)
+* Bower(https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#Bower)
+* Polymer(https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#Polymer)
 
 ## Ace-Editor (Brace)
 Ace (Ajax.org Cloud9 Editor) ist ein einbettbarer open source Code-Editor für JavaScript- und Web-Anwendungen, welcher neben einer Vielzahl von Features vor allem Autovervollständigung und Syntax Highlighting für über 100 Sprachen bietet. Brace ist dabei eine browserify kompatible Variante des Ace-Editors.
