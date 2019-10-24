@@ -1,0 +1,1 @@
+Folgend werden die in Zeta verwendeten Technologien erklärt und eingeordnet.
