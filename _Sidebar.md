@@ -1,6 +1,6 @@
 # yZeta
 ### Grundlagen
-1. [Zeta Technologien](https://github.com/Zeta-Project/yzeta/wiki/1.-a)
+1. [Zeta Technologien](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien)
 2. a
 3. a
 
