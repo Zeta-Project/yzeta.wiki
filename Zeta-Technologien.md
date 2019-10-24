@@ -1,6 +1,6 @@
 Folgend werden die in Zeta verwendeten Technologien erklärt und eingeordnet.
 
-* Ace (Brace)
+* [(Ace (Brace)](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologien#ace-editor-brace)
 * Webpack
 * Node.js
 * NPM
