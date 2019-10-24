@@ -2,7 +2,7 @@
 ### Grundlagen
 1. [Zeta Technologys](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Technologys)
 2. [Zeta Architecture](https://github.com/Zeta-Project/yzeta/wiki/Zeta-Architecture)
-3. a
+3. [yzeta Architecture](https://github.com/Zeta-Project/yzeta/wiki/yzeta-Architecture)
 
 ### Installation
 1. [Setup the Environment](https://github.com/Zeta-Project/yzeta/wiki/setup-the-environment)
