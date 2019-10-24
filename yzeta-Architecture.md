@@ -1,1 +1,1 @@
-file:///home/daniel/Downloads/yZeta-Architecture.jpg
+https://drive.google.com/open?id=1TsXtXC4qe4JojT0IibLyZcWMaO1spIDy
