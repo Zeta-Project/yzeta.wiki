@@ -1,7 +1,8 @@
 Folgende Schritte sind Nötig um das Zeta Projekt auf den folgenden Servern lauffähig zu machen.
-* Mit SSH-Client verbinden
+### Über SSH mit Server verbinden
 * Development: http://zeta-dev.syslab.in.htwg-konstanz.de/
 * Productive: http://zeta.syslab.in.htwg-konstanz.de/
+* (Ask Admin for the Access data)
 
 ### prerequisites
 * `apt-get update`
