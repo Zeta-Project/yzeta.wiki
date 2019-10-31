@@ -9,5 +9,6 @@
 2. [Docker](https://github.com/Zeta-Project/yzeta/wiki/Docker)
 3. a
 
-### test3
-3. c
+### Documentation
+1. REST API
+2. JSON Definition
