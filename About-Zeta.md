@@ -1,0 +1,1 @@
+Zeta ist ein Tool zur automatischen Generierung einer grafischen DSL aus einer Reihe von Textsprachen. In Kombination mit einem geeigneten Metamodell stellen diese Textdefinitionen die Eingabe für einen Generator dar, der einen grafischen Editor für das Web erstellt.
